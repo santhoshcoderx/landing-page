@@ -88,49 +88,76 @@ button:hover {
 /* ------------------------------------------- */
 /* info section */
 
-.info h2{
+.info h2 {
     color: #1f2937;
     font-size: 36px;
     font-weight: 900;
     text-align: center;
 }
 
-.cards{
+.cards {
     display: flex;
     justify-content: center;
     gap: 40px;
 }
 
-.card{
+.card {
     width: 200px;
     text-align: center;
 }
 
-.card img{
+.card img {
     width: 100%;
     border: 4px solid #3882f6;
     border-radius: 12px;
 }
 
-.card p{
+.card p {
     color: #1f2937;
     font-size: 14px;
 }
 
 /* quote section */
 
-.quote{
+.quote {
     background-color: #e5e7eb;
     padding: 100px 0;
 }
 
-.quote p{
+.quote p {
     color: #1f2937;
     font-weight: 300;
     font-size: 36px;
     font-style: italic;
 }
 
-.quote h3{
+.quote h3 {
     text-align: right;
+}
+
+/* cta section */
+
+.cta-box {
+    background-color: #3882f6;
+    color: #f9faf8;
+    padding: 40px 80px;
+    border-radius: 10px;
+    /* flex */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* footer */
+
+footer {
+    background-color: #1f2937;
+    padding: 40px;
+    text-align: center;
+    color: #f9faf8;
+}
+
+/* add soace b/w section */
+section {
+    margin-bottom: 60px;
 }
